@@ -1,0 +1,120 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Электронная Визитка</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="icon" href="images/fovicoin.svg" type="image/svg+xml">
+</head>
+<body class="lock-scroll">
+    <!-- Анимация загрузки -->
+    <div id="loading-screen" class="loading-screen">
+        <video class="custom-loading-gif" autoplay muted playsinline preload="auto" webkit-playsinline>
+            <source src="images/loading-animation.mp4" type="video/mp4">
+            <source src="images/loading-animation.webm" type="video/webm">
+        </video>
+    </div>
+
+    <!-- Основной контент -->
+    <main id="main-content" class="main-content hidden">
+        <!-- Шапка -->
+        <header class="header">
+            <div class="container">
+                <div class="profile-section">
+                    <div class="profile-image">
+                        <img src="images/profile1.jpg" alt="Фото профиля" id="profile-photo">
+                    </div>
+                    <div class="profile-info">
+                        <h1 class="name" id="full-name">ПОЛИНА ЖУКОВА</h1>
+                        <p class="title" id="job-title">Генеральный директор</p>
+                        <p class="company" id="company-name">ООО "Центр Кино"</p>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Кнопка сохранить контакт -->
+        <section class="save-contact-section">
+            <div class="container">
+                <button class="save-contact-btn" id="save-contact-btn">СОХРАНИТЬ КОНТАКТ</button>
+            </div>
+        </section>
+
+        <!-- Контактная информация -->
+        <section class="contact-section">
+            <div class="container">
+                <h2>Контактная информация</h2>
+                <div class="contact-grid">
+                    <div class="contact-item" data-action="phone" role="button" tabindex="0">
+                        <i class="fas fa-phone"></i>
+                        <div class="contact-details">
+                            <span class="label">Телефон</span>
+                            <a href="tel:+79001234567" id="phone">+7 (963) 669-22-24</a>
+                        </div>
+                    </div>
+                    <div class="contact-item" data-action="email" role="button" tabindex="0">
+                        <i class="fas fa-envelope"></i>
+                        <div class="contact-details">
+                            <span class="label">Email</span>
+                            <a href="mailto:email@example.com" id="email">Polina.Zhukova@center-kino.ru</a>
+                        </div>
+                    </div>
+                    <div class="contact-item" data-action="address" role="button" tabindex="0">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div class="contact-details">
+                            <span class="label">Адрес</span>
+                            <span id="address">г. Москва, ул. Бахрушина, д. 32, стр. 1</span>
+                        </div>
+                    </div>
+                    <div class="contact-item" data-action="telegram" role="button" tabindex="0">
+                        <i class="fab fa-telegram"></i>
+                        <div class="contact-details">
+                            <span class="label">Telegram</span>
+                            <a href="#" target="_blank" id="contact-telegram">@po_ponte</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+
+        
+
+        <!-- МОИ ПРОЕКТЫ -->
+        <section class="social-section">
+            <div class="container">
+                <h2>МОИ ПРОЕКТЫ</h2>
+                <div class="social-grid" id="social-container">
+                    <a href="https://center-kino.ru" class="social-item" target="_blank" rel="noopener noreferrer">
+                        <img src="images/логотип_Цк.png" alt="center-kino.ru">
+                    </a>
+                    <a href="https://kino-class.ru" class="social-item project-kinoklass" target="_blank" rel="noopener noreferrer">
+                        <img src="images/логотип_кинокласс.png" alt="kino-class.ru">
+                    </a>
+                    <a href="https://kinotekakino.ru" class="social-item project-kinoteka" target="_blank" rel="noopener noreferrer">
+                        <img src="images/logo_kinoteka.svg" alt="kinotekakino.ru">
+                    </a>
+                    <a href="https://center-vnimaniya.ru" class="social-item project-vnimanie" target="_blank" rel="noopener noreferrer">
+                        <img src="images/логотип_внимание.png" alt="center-vnimaniya.ru">
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        
+
+        <!-- Футер -->
+        <footer class="footer">
+            <div class="container">
+                <p>&copy; 2025 Электронная визитка ООО "Центр Кино". Все права защищены.</p>
+            </div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
